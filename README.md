@@ -1,0 +1,1 @@
+# Auto_Screenshot_Scrolling
